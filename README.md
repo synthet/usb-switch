@@ -19,10 +19,10 @@ Default:
     pip install wmi monitorcontrol
     ```
 2.  **Run**:
-    Double-click `run_monitor.bat` or run `python usb_monitor.py` in a terminal.
+    Double-click `scripts\run_monitor.bat` or run `python usb_monitor.py` in a terminal.
 
 ## Auto-Start
 To run on startup:
 1.  Press `Win` + `R`, type `shell:startup`, and press Enter.
-2.  Copy `run_monitor.bat` (or a shortcut to it) into that folder.
+2.  Put a shortcut to `scripts\run_monitor.bat` into that folder.
 
