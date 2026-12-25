@@ -1,4 +1,6 @@
-# USB Switch Monitor Controller
+<img src="assets/icon-256.png" width="96" height="96" alt="USB Switch icon">
+
+# USB Switch
 
 Automated input switching for Dell monitors when toggling a USB KVM between Windows and Mac.
 
